@@ -1,6 +1,6 @@
 [package]
 name = "yallhwt"
-version = "0.1.0"
+version = "0.1.3"
 authors = ["Andrii T. <andriitaftay@gmail.com>"]
 edition = "2021"
 repository = "https://github.com/andriitaftay/yallhwt"
